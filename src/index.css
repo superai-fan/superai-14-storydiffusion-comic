@@ -1,0 +1,4 @@
+@import './studio.css';
+@tailwind base;
+@tailwind components;
+@tailwind utilities;

@@ -1,0 +1,29 @@
+{
+  "id": "superai-14",
+  "slug": "storydiffusion-comic",
+  "name_en": "SuperAI StoryDiffusion Comic",
+  "name_zh": "SuperAI 漫剧画坊",
+  "version": "1.0.0",
+  "category": "video-media",
+  "execution_mode": "hybrid",
+  "compat": [
+    "superai",
+    "mcp",
+    "dsh"
+  ],
+  "license": "Apache-2.0",
+  "intent_tags": [
+    "video",
+    "comic",
+    "storyboard",
+    "illustration",
+    "storytelling",
+    "漫剧",
+    "分镜",
+    "连环画"
+  ],
+  "summary_en": "Character-consistent storyboard and comic panel generator for illustrated short dramas, novels, and visual scripts.",
+  "summary_zh": "人物画风一致的漫剧分镜与连环画创作引擎，支持网文转绘本与短视频动态分镜。",
+  "homepage": "https://superai.fan/plugins/storydiffusion-comic",
+  "zero_trust_verified": true
+}
